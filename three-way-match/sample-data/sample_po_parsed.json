@@ -1,0 +1,57 @@
+{
+  "_id": "665a1b2c3d4e5f6a7b8c9d0e",
+  "poNumber": "CI4PO05788",
+  "poDate": "2026-03-17",
+  "poReleaseDate": "2026-03-17",
+  "expectedDeliveryDate": "2026-04-02",
+  "poExpiryDate": "2026-04-04",
+  "vendorName": "M/s AFP",
+  "vendorAddress": "GALA NO 5/17 AB, Mumbai, Maharashtra, India-400072",
+  "vendorGstin": "27ABACA2423J1Z0",
+  "buyerName": "CLOUDSTORE RETAIL PRIVATE LIMITED",
+  "buyerGstin": "27AAKCC0172C1Z1",
+  "paymentTerms": "0 Days",
+  "items": [
+    {
+      "itemCode": "11423",
+      "description": "Cheesy Spicy Veg Momos 24.0 Pieces",
+      "quantity": 50,
+      "unitPrice": 220.762,
+      "taxableValue": 11038.10,
+      "hsnCode": "19022010",
+      "mrp": 305.00
+    },
+    {
+      "itemCode": "11797",
+      "description": "Meatigo Hot Wings 250.0 g",
+      "quantity": 75,
+      "unitPrice": 126.667,
+      "taxableValue": 9500.00,
+      "hsnCode": "02071400",
+      "mrp": 175.00
+    },
+    {
+      "itemCode": "18003",
+      "description": "Meatigo Chicken Curry Cut Skinless Frozen 450.0 g",
+      "quantity": 120,
+      "unitPrice": 141.143,
+      "taxableValue": 16937.14,
+      "hsnCode": "02071300",
+      "mrp": 195.00
+    },
+    {
+      "itemCode": "18004",
+      "description": "Meatigo Chicken Boneless Breast Frozen 450.0 g",
+      "quantity": 540,
+      "unitPrice": 199.048,
+      "taxableValue": 107485.71,
+      "hsnCode": "02071300",
+      "mrp": 275.00
+    }
+  ],
+  "totalAmount": 995278.28,
+  "totalTax": 49763.91,
+  "grandTotal": 1045042.19,
+  "rawFile": "PO__1_.pdf",
+  "uploadedAt": "2026-05-14T10:00:00.000Z"
+}

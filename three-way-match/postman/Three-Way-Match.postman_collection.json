@@ -1,0 +1,156 @@
+{
+  "info": {
+    "name": "Three-Way Match Engine",
+    "description": "API collection for PO, GRN, Invoice three-way match engine",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    },
+    {
+      "key": "poNumber",
+      "value": "CI4PO05788",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health",
+        "description": "Verify the server is running"
+      }
+    },
+    {
+      "name": "Upload PO",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/documents/upload",
+        "description": "Upload a Purchase Order PDF",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/PO__1_.pdf",
+              "description": "PDF file of the Purchase Order"
+            },
+            {
+              "key": "documentType",
+              "value": "po",
+              "type": "text"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Upload GRN",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/documents/upload",
+        "description": "Upload a Goods Receipt Note PDF",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/GRN__1_.pdf",
+              "description": "PDF file of the GRN"
+            },
+            {
+              "key": "documentType",
+              "value": "grn",
+              "type": "text"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Upload Invoice",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/documents/upload",
+        "description": "Upload a Tax Invoice PDF",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/Invoice__1_.pdf",
+              "description": "PDF file of the Invoice"
+            },
+            {
+              "key": "documentType",
+              "value": "invoice",
+              "type": "text"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Match Result",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/match/{{poNumber}}",
+        "description": "Get three-way match result for a PO number"
+      }
+    },
+    {
+      "name": "Get Document by ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/documents/:id",
+        "description": "Get a parsed document by its MongoDB ID",
+        "url": {
+          "raw": "{{baseUrl}}/documents/DOCUMENT_ID_HERE",
+          "host": ["{{baseUrl}}"],
+          "path": ["documents", "DOCUMENT_ID_HERE"]
+        }
+      }
+    },
+    {
+      "name": "List All Documents",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/documents",
+        "description": "List all uploaded documents"
+      }
+    },
+    {
+      "name": "List Documents by PO Number",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/documents?poNumber={{poNumber}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["documents"],
+          "query": [
+            {
+              "key": "poNumber",
+              "value": "{{poNumber}}"
+            }
+          ]
+        },
+        "description": "Filter documents by PO number"
+      }
+    },
+    {
+      "name": "Rerun Match",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/match/{{poNumber}}/rerun",
+        "description": "Manually retrigger matching for a PO number"
+      }
+    }
+  ]
+}

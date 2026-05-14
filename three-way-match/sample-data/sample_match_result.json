@@ -1,0 +1,71 @@
+{
+  "poNumber": "CI4PO05788",
+  "status": "partially_matched",
+  "reasons": [
+    "invoice_qty_exceeds_grn_qty"
+  ],
+  "lastUpdated": "2026-05-14T10:15:00.000Z",
+  "documents": {
+    "po": {
+      "_id": "665a1b2c3d4e5f6a7b8c9d0e",
+      "poNumber": "CI4PO05788",
+      "poDate": "2026-03-17",
+      "vendorName": "M/s AFP",
+      "items": 40
+    },
+    "grns": [
+      {
+        "_id": "665a1b2c3d4e5f6a7b8c9d1f",
+        "grnNumber": "CI4000020234",
+        "grnDate": "2026-03-24",
+        "totalReceived": 4705
+      }
+    ],
+    "invoices": [
+      {
+        "_id": "665a1b2c3d4e5f6a7b8c9d2a",
+        "invoiceNumber": "IN25MH2504251",
+        "invoiceDate": "2026-03-24",
+        "grandTotal": 780426.87
+      }
+    ]
+  },
+  "itemDetails": [
+    {
+      "itemCode": "11423",
+      "description": "Cheesy Spicy Veg Momos 24.0 Pieces",
+      "poQuantity": 50,
+      "totalGrnQuantity": 50,
+      "totalInvoiceQuantity": 50,
+      "status": "matched",
+      "reasons": []
+    },
+    {
+      "itemCode": "11797",
+      "description": "Meatigo Hot Wings 250.0 g",
+      "poQuantity": 75,
+      "totalGrnQuantity": 75,
+      "totalInvoiceQuantity": 75,
+      "status": "matched",
+      "reasons": []
+    },
+    {
+      "itemCode": "18003",
+      "description": "Meatigo Chicken Curry Cut Skinless Frozen 450.0 g",
+      "poQuantity": 120,
+      "totalGrnQuantity": 30,
+      "totalInvoiceQuantity": 30,
+      "status": "matched",
+      "reasons": []
+    },
+    {
+      "itemCode": "18004",
+      "description": "Meatigo Chicken Boneless Breast Frozen 450.0 g",
+      "poQuantity": 540,
+      "totalGrnQuantity": 30,
+      "totalInvoiceQuantity": 30,
+      "status": "matched",
+      "reasons": []
+    }
+  ]
+}
